@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:16
+    container_name: aerofuel-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: aerofuel
+      POSTGRES_USER: aerofuel
+      POSTGRES_PASSWORD: aerofuel_local_dev
+    ports:
+      - "5432:5432"
+    volumes:
+      - aerofuel_pgdata:/var/lib/postgresql/data
+
+volumes:
+  aerofuel_pgdata:

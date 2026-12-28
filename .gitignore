@@ -1,0 +1,33 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+node_modules/
+dist/
+.DS_Store
+.coverage
+
+# Ignore all local environment files
+.env
+.env.*
+!.env.example
+
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+
+# Secrets and private keys
+*.pem
+*.key
+
+
+# TypeScript generated files
+*.tsbuildinfo
